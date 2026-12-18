@@ -1,0 +1,14 @@
+node_modules/
+dist/
+android/
+*.apk
+*.jks
+*.keystore
+*.tsbuildinfo
+.env*
+*.log
+*.zip
+.DS_Store
+*.sqlite*
+memory/
+localSeed.json
