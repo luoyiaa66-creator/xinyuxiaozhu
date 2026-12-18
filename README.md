@@ -4,6 +4,16 @@
 
 **无需注册或部署账号服务器。** 自备可用的模型 API Key。请求由当前设备直接发给你指定的服务商。项目不提供免费模型额度，不包含共享密钥、预设账号或管理员后台。
 
+## Android 直接安装
+
+[**下载心语小筑 Android 安装包（v1.0.0）**](https://github.com/luoyiaa66-creator/xinyuxiaozhu/releases/download/v1.0.0/xinyuxiaozhu-android.apk) · [版本说明与 SHA-256 校验值](https://github.com/luoyiaa66-creator/xinyuxiaozhu/releases/tag/v1.0.0)
+
+1. 用 Android 手机点击上方链接，下载 `xinyuxiaozhu-android.apk`。如果在电脑上下载，请将文件传到手机。
+2. 打开下载的 APK，按系统提示安装。若系统要求授权，请核对下载来源，仅为本次使用的浏览器或文件管理器允许安装，完成后可关闭该权限。
+3. 打开心语小筑，填写自己的接口地址、模型 ID 和 API Key，点击 **测试连接并进入**。直接安装无需准备开发环境。
+
+> 已安装开源调试版的用户请注意，正式版使用独立签名。若遇到签名冲突，请先另行保存重要聊天，再卸载调试版并安装正式版。卸载会清除本机数据。旧账号版使用不同包名，可以共存。
+
 ## 第一次使用
 
 1. 从自己信任的模型服务商控制台获取 HTTPS 接口地址、已开通的聊天模型 ID 和 API Key。建议新建一个仅供本应用使用、带额度限制的密钥。
@@ -61,7 +71,7 @@ npm run preview
 
 测试用模拟接口验证认证失败、空响应、成功进入、聊天、密钥不落盘和断开连接，不需要真实密钥。构建产物位于 `dist/`。静态部署时将该目录发布到独立 HTTPS 站点的根路径，避免和其他应用共用同一来源。不要直接双击打开 HTML，也不要发布整个工程目录。
 
-## 构建 Android 测试包
+## 开发者可选 · 构建 Android 测试包
 
 使用 JDK 17、Android SDK 34 和 Build Tools 34.0.0，设置好 `JAVA_HOME` 与 `ANDROID_HOME`。首次构建需要下载 Gradle 和 Android 依赖。建议把仓库放在简短的英文路径下。
 
